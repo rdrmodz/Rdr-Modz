@@ -46,11 +46,20 @@ footer{border-top:1px solid var(--line);margin-top:27px;padding-top:17px;color:v
 <div class="status"><span class="dot"></span><span><b>Exploit status:</b> Not checked — no exploit has been run</span></div>
 </section>
 <section class="panel">
-<h2>02 / 14.04 HEN PROJECT</h2>
-<p>The public <b>saudid0s/1404hen</b> project targets PS4 firmware 14.04. Its documented setup requires a PC running Python 3 on the same network as the PS4; the PC serves the page and staged runner to the console browser. This RDR MODZ page does not host or execute the exploit.</p>
-<div class="status"><span class="dot"></span><span><b>Compatibility:</b> Project targets firmware 14.04; verify your exact model and read the current README first.</span></div>
-<a class="btn primary" href="https://github.com/saudid0s/1404hen" target="_blank" rel="noopener">OPEN ORIGINAL 1404HEN PROJECT ↗</a>
-<p style="margin-top:13px">Important project notes: one attempt per boot; do not refresh or press Back during a run. The upstream README says its page/runner had not yet been tested on a real PS4 at the time documented. The server accepts commands for execution on the console, so use only source you have inspected and a trusted local network.</p>
+<h2>02 / CONNECT TO YOUR 14.04 HEN HOST</h2>
+<p><b>Important:</b> the HEN runner is served by your own PC. GitHub Pages cannot run the local Python host for you. Your PC and PS4 must be on the same trusted home network.</p>
+<div class="status"><span class="dot"></span><span><b>Target:</b> PS4 firmware 14.04 — not automatically detected</span></div>
+<p><b>Step 1.</b> On your PC, download the ZIP from the original project below, extract it, and open a terminal in the extracted folder.</p>
+<p><b>Step 2.</b> Start the project host with <code>python serve_1404.py</code> (Windows may use <code>py serve_1404.py</code>). Keep the terminal window open.</p>
+<p><b>Step 3.</b> Find your PC's local IPv4 address. On Windows, run <code>ipconfig</code> and use the IPv4 address for your Wi-Fi/Ethernet adapter.</p>
+<label for="hostip" style="display:block;margin:12px 0 7px;font-size:13px;font-weight:bold">Enter your PC's local IPv4 address</label>
+<input id="hostip" inputmode="decimal" autocomplete="off" placeholder="Example: 192.168.1.25" aria-label="PC local IPv4 address" style="width:100%;padding:14px;border-radius:10px;border:1px solid #38516f;background:#0b1421;color:#f4f8ff;font-size:16px">
+<a id="openhost" class="btn primary" href="https://github.com/saudid0s/1404hen" style="margin-top:12px" rel="noopener">OPEN ORIGINAL PROJECT ↗</a>
+<p id="hosthelp" style="margin-top:10px">Enter the PC address to create the local PS4 browser link: http://PC-IP:1992/index.html</p>
+<p><b>Step 4.</b> On the PS4, open the local address in its browser. Follow the upstream project's instructions exactly. Do not refresh or press Back during a run.</p>
+<a class="btn secondary" href="https://github.com/saudid0s/1404hen/archive/refs/heads/main.zip" target="_blank" rel="noopener" style="margin-top:12px">DOWNLOAD ORIGINAL PROJECT ZIP ↗</a>
+<a class="btn secondary" href="https://github.com/saudid0s/1404hen" target="_blank" rel="noopener" style="margin-top:10px">READ UPSTREAM README ↗</a>
+<p style="margin-top:13px">Safety note: the host accepts commands for execution on the console. Review the source before running it and keep the host restricted to a trusted local network. The upstream README reports that the one-button runner was tested against a simulated console, not a real PS4; real-console success is not confirmed.</p>
 </section>
 <section class="panel">
 <h2>03 / GOLDHEN PROJECT</h2>
@@ -63,4 +72,25 @@ footer{border-top:1px solid var(--line);margin-top:27px;padding-top:17px;color:v
 </section>
 <div class="notice"><b>Important:</b> This is an original dashboard and link launcher, not a newly developed exploit engine. It does not execute payloads, modify system memory, install GoldHEN, or detect success. The linked 1404hen project is community research, not code written by RDR MODZ. This dashboard does not execute it. Review upstream source, compatibility, safety notes and hashes before use. Avoid unofficial mirrors and do not update your console if you intend to remain on 14.04.</div>
 <footer><b>RDR MODZ GOLDHEN ENGINE V1</b> — independent fan project; not affiliated with Sony or GoldHEN developers.<br><a href="https://github.com/GoldHEN/GoldHEN">GoldHEN project</a> · <a href="https://github.com/X-F1REBALL-X/ps4-jb">Community host source</a></footer>
-</main></body></html>
+</main>
+<script>
+(function(){
+  const field=document.getElementById('hostip');
+  const link=document.getElementById('openhost');
+  const help=document.getElementById('hosthelp');
+  field.addEventListener('input',function(){
+    const ip=field.value.trim();
+    const valid=/^(?:(?:25[0-5]|2[0-4]\\d|1?\\d?\\d)\\.){3}(?:25[0-5]|2[0-4]\\d|1?\\d?\\d)$/.test(ip);
+    if(valid){
+      link.href='http://'+ip+':1992/index.html';
+      link.textContent='OPEN LOCAL 1404HEN RUNNER ↗';
+      help.textContent='Local runner link: '+link.href+' — use this from the PS4 browser on the same network.';
+    }else{
+      link.href='https://github.com/saudid0s/1404hen';
+      link.textContent='OPEN ORIGINAL PROJECT ↗';
+      help.textContent='Enter a valid local IPv4 address to create the PS4 browser link.';
+    }
+  });
+})();
+</script>
+</body></html>
