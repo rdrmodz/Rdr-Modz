@@ -1,10 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#070b12">
-<title>RDR MODZ GOLDHEN | PS4 14.04</title>
+<title>RDR MODZ GOLDHEN ENGINE V1</title>
 <style>
 :root{--bg:#070b12;--panel:#101b2b;--line:#263c56;--cyan:#36dfff;--blue:#3978ff;--muted:#9aabc4}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#123e5d 0,transparent 48%),var(--bg);color:#f4f8ff;font-family:Arial,Helvetica,sans-serif;min-height:100vh}
@@ -12,43 +11,54 @@ main{width:min(960px,92%);margin:auto;padding:25px 0 48px}
 header{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:17px}
 .brand{font-size:clamp(24px,5vw,35px);font-weight:950;letter-spacing:2px}.brand span{color:var(--cyan);text-shadow:0 0 18px #36dfff77}
 .pill{border:1px solid #1b7895;color:#83eaff;border-radius:99px;padding:8px 12px;font-size:11px;letter-spacing:1px}
-.hero{text-align:center;padding:48px 0 23px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:4px;font-weight:bold}
-h1{font-size:clamp(38px,9vw,74px);line-height:.95;letter-spacing:-2px;margin:16px 0}
-h1 span{color:var(--cyan);text-shadow:0 0 25px #20bde866}
-.sub{color:var(--muted);font-size:15px;line-height:1.7;max-width:670px;margin:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:13px;margin:25px 0}
-.card{background:linear-gradient(145deg,#15263d,#0d1421);border:1px solid var(--line);border-radius:15px;padding:19px}
-.card small{color:var(--muted);letter-spacing:1.5px;font-size:10px}.card strong{display:block;font-size:20px;margin-top:9px}
-.launch{margin:21px 0;padding:26px;border:1px solid #1b7895;border-radius:18px;background:linear-gradient(145deg,#102f47,#101a2a);text-align:center;box-shadow:0 0 32px #087ca322}
-.launch h2{margin:0 0 8px;font-size:22px;letter-spacing:1px}.launch p{color:var(--muted);font-size:13px;line-height:1.6;margin:0 auto 18px;max-width:630px}
-.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:17px 0}
-.btn{display:block;text-align:center;text-decoration:none;padding:16px 12px;border-radius:12px;font-weight:850;letter-spacing:.5px}
+.hero{text-align:center;padding:43px 0 22px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:4px;font-weight:bold}
+h1{font-size:clamp(37px,9vw,70px);line-height:.96;letter-spacing:-2px;margin:15px 0}h1 span{color:var(--cyan);text-shadow:0 0 25px #20bde866}
+.sub{color:var(--muted);font-size:14px;line-height:1.7;max-width:680px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:22px 0}
+.card{background:linear-gradient(145deg,#15263d,#0d1421);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card small{color:var(--muted);letter-spacing:1.3px;font-size:10px}.card strong{display:block;font-size:19px;margin-top:8px}
+.panel{margin:18px 0;padding:23px;border:1px solid #1b7895;border-radius:17px;background:linear-gradient(145deg,#102f47,#101a2a)}
+.panel h2{font-size:19px;margin:0 0 8px}.panel p{font-size:13px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.status{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:#0b1421;border-radius:10px;padding:13px;margin:12px 0 17px;font-size:13px}
+.dot{width:9px;height:9px;border-radius:50%;background:#f0b64d;box-shadow:0 0 10px #f0b64d88;flex:none}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.btn{display:block;text-align:center;text-decoration:none;padding:15px 11px;border-radius:11px;font-weight:850;font-size:13px;letter-spacing:.3px}
 .primary{background:linear-gradient(100deg,#16b9dc,#356fff);color:#06101b}.secondary{border:1px solid #38516f;color:#eaf6ff;background:#101a2a}
-.notice{border:1px solid #765b25;background:#241d10;color:#f5d99b;padding:16px;border-radius:12px;line-height:1.6;font-size:13px}
-footer{border-top:1px solid var(--line);margin-top:28px;padding-top:18px;color:var(--muted);font-size:12px;line-height:1.8}footer a{color:#8deaff}
-@media(max-width:560px){.actions{grid-template-columns:1fr}.hero{padding-top:38px}}
+.notice{border:1px solid #765b25;background:#241d10;color:#f5d99b;padding:15px;border-radius:12px;line-height:1.6;font-size:12px}
+footer{border-top:1px solid var(--line);margin-top:27px;padding-top:17px;color:var(--muted);font-size:12px;line-height:1.8}footer a{color:#8deaff}
+@media(max-width:560px){.actions{grid-template-columns:1fr}.hero{padding-top:35px}}
 </style>
 </head>
 <body><main>
-<header><div class="brand">RDR <span>MODZ</span></div><div class="pill">GOLDHEN • 14.04</div></header>
-<section class="hero"><div class="eyebrow">RDR MODZ PRESENTS</div>
-<h1>RDR MODZ<br><span>GOLDHEN</span></h1>
-<p class="sub">Your custom PS4 14.04 community dashboard. One place for the community host, GoldHEN project releases, and host source information.</p></section>
+<header><div class="brand">RDR <span>MODZ</span></div><div class="pill">ENGINE V1 • 14.04</div></header>
+<section class="hero"><div class="eyebrow">CUSTOM PS4 FAT PROJECT</div>
+<h1>GOLDHEN<br><span>ENGINE V1</span></h1>
+<p class="sub">A custom RDR MODZ control dashboard for a PS4 Fat running firmware 14.04. Use trusted community resources and verify compatibility before launching anything.</p></section>
 <section class="grid">
-<div class="card"><small>FIRMWARE PROFILE</small><strong>PS4 • 14.04</strong></div>
-<div class="card"><small>DASHBOARD BUILD</small><strong>RDR V1.0</strong></div>
-<div class="card"><small>HOST STATUS</small><strong>External link</strong></div>
+<div class="card"><small>CONSOLE PROFILE</small><strong>PS4 Fat</strong></div>
+<div class="card"><small>TARGET FIRMWARE</small><strong>14.04</strong></div>
+<div class="card"><small>ENGINE VERSION</small><strong>RDR V1.0</strong></div>
 </section>
-<section class="launch">
-<h2>EXPLOIT HOST LAUNCH</h2>
-<p>Open the community-maintained host from your PS4 browser. The button opens the external host; this RDR MODZ dashboard is your custom launcher interface and does not contain its own exploit engine.</p>
-<a class="btn primary" href="https://x-f1reball-x.github.io/ps4-jb/" target="_blank" rel="noopener">START COMMUNITY HOST ↗</a>
+<section class="panel">
+<h2>01 / SYSTEM PROFILE</h2>
+<p>This page cannot read your console firmware or confirm jailbreak status from the browser. Confirm these details on your PS4 before continuing.</p>
+<div class="status"><span class="dot"></span><span><b>Firmware:</b> User-confirmed target 14.04 — not automatically detected</span></div>
+<div class="status"><span class="dot"></span><span><b>Exploit status:</b> Not checked — no exploit has been run</span></div>
+</section>
+<section class="panel">
+<h2>02 / EXPLOIT HOST</h2>
+<p>Open the community-maintained host in your PS4 browser. The host is external; RDR MODZ does not contain a custom kernel exploit or guarantee compatibility with 14.04.</p>
+<a class="btn primary" href="https://x-f1reball-x.github.io/ps4-jb/" target="_blank" rel="noopener">OPEN COMMUNITY HOST ↗</a>
+</section>
+<section class="panel">
+<h2>03 / GOLDHEN PROJECT</h2>
+<p>Check the official GoldHEN project releases and their supported firmware information. Only use a release explicitly documented as compatible with your console firmware.</p>
+<a class="btn secondary" href="https://github.com/GoldHEN/GoldHEN/releases" target="_blank" rel="noopener">VIEW OFFICIAL RELEASES ↗</a>
 </section>
 <section class="actions">
-<a class="btn secondary" href="https://github.com/GoldHEN/GoldHEN/releases" target="_blank" rel="noopener">GOLDHEN RELEASES ↗</a>
-<a class="btn secondary" href="https://github.com/X-F1REBALL-X/ps4-jb" target="_blank" rel="noopener">EXPLOIT HOST SOURCE ↗</a>
+<a class="btn secondary" href="https://github.com/X-F1REBALL-X/ps4-jb" target="_blank" rel="noopener">HOST SOURCE CODE ↗</a>
+<a class="btn secondary" href="https://github.com/rdrmodz/Rdr-Modz" target="_blank" rel="noopener">RDR MODZ REPOSITORY ↗</a>
 </section>
-<div class="notice"><b>Compatibility note:</b> Check that the upstream host specifically supports PS4 firmware 14.04 and your console model before using it. This dashboard does not guarantee a successful jailbreak. Use trusted project sources and avoid updating your console if you intend to stay on 14.04.</div>
-<footer><b>RDR MODZ GOLDHEN</b> — independent community dashboard; not affiliated with Sony or the GoldHEN developers.<br>
-GoldHEN: <a href="https://github.com/GoldHEN/GoldHEN/releases">official releases</a> · Host source: <a href="https://github.com/X-F1REBALL-X/ps4-jb">community repository</a></footer>
+<div class="notice"><b>Important:</b> This is an original dashboard and link launcher, not a newly developed exploit engine. It does not execute payloads, modify system memory, install GoldHEN, or detect success. A real exploit engine requires a verified vulnerability and tested implementation for the exact firmware. Avoid unofficial mirrors and do not update your console if you intend to remain on 14.04.</div>
+<footer><b>RDR MODZ GOLDHEN ENGINE V1</b> — independent fan project; not affiliated with Sony or GoldHEN developers.<br><a href="https://github.com/GoldHEN/GoldHEN">GoldHEN project</a> · <a href="https://github.com/X-F1REBALL-X/ps4-jb">Community host source</a></footer>
 </main></body></html>
